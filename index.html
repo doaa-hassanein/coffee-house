@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Brewery — Exceptional coffee for brighter days. Ethically sourced, expertly roasted, delivered to your door."
+    />
+    <title>Brewery | Exceptional Coffee for Brighter Days</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="logo">Brewery<span>.</span></a>
+        <nav class="nav-links">
+          <a href="#categories">Shop</a><a href="#menu">Menu</a
+          ><a href="#featured">Collections</a> <a href="#story">Our Story</a
+          ><a href="#testimonials">Reviews</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Search">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </button>
+          <button class="icon-btn" aria-label="Cart">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+              <path d="M3 6h18" />
+              <path d="M16 10a4 4 0 0 1-8 0" /></svg
+            ><span class="cart-count">0</span>
+          </button>
+          <a href="#categories" class="btn btn-primary nav-btn">Shop Now</a>
+          <button
+            class="icon-btn burger"
+            aria-label="Menu"
+            aria-expanded="false"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-container">
+        <div>
+          <h1>Exceptional Coffee for <em>Brighter Days</em></h1>
+          <p class="hero-sub">
+            Carefully sourced beans. Expertly roasted. Delivered to your door.
+            Because great coffee makes life better.
+          </p>
+          <div class="hero-buttons">
+            <a href="#categories" class="btn btn-primary">Shop Collection</a>
+            <a href="#story" class="btn btn-outline">Explore Our Story</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-icon">🌱</span
+              ><span>Ethically<br />Sourced Beans</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">🚚</span
+              ><span>Free Shipping<br />Over $50</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">♻️</span
+              ><span>Sustainable<br />Packaging</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+              alt="Fresh cup of coffee with Brewery beans"
+            />
+          </div>
+          <div class="hero-badge"><b>100%</b><span>Arabica</span></div>
+        </div>
+      </div>
+    </section>
+
+    
+<!-- SHOP BY CATEGORY -->
+<section id="categories" class="section">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <span class="section-eyebrow">FIND YOUR FAVORITE</span>
+        <h2>Explore Our Collections</h2>
+      </div>
+      <a href="#featured" class="link-arrow">View All Products ↗</a>
+    </div>
+
+    <div class="grid-4">
+
+      <article class="card">
+        <div class="card-img">
+          <img
+            src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=700&q=85"
+            alt="Premium coffee beans"
+            loading="lazy"
+          />
+        </div>
+        <div class="card-info">
+          <h3>Single Origin</h3>
+          <p class="product-notes">
+            Discover unique flavors from around the world.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img">
+          <img
+            src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700&q=85"
+            alt="Freshly brewed specialty coffee"
+            loading="lazy"
+          />
+        </div>
+        <div class="card-info">
+          <h3>Signature Blends</h3>
+          <p class="product-notes">
+            Rich, balanced blends crafted for every moment.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700&q=85"
+            alt="Coffee brewing setup"
+            loading="lazy"
+          />
+        </div>
+        <div class="card-info">
+          <h3>Brewing Essentials</h3>
+          <p class="product-notes">
+            Everything you need for the perfect cup.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img">
+          <img
+            src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=700&q=85"
+            alt="Cold coffee drink"
+            loading="lazy"
+          />
+        </div>
+        <div class="card-info">
+          <h3>Cold Brew</h3>
+          <p class="product-notes">
+            Smooth and refreshing coffee experiences.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- MENU -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="menu-band">
+          <div class="section-heading">
+            <h2>Explore Our Coffee Menu</h2>
+            <a href="#" class="link-arrow">View Full Menu</a>
+          </div>
+          <div class="menu-api-grid" id="menuApiGrid">
+            <p class="menu-loading">Brewing our menu... ☕</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section id="story" class="section">
+      <div class="container story-container">
+        <div class="story-image">
+          <img
+            src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80"
+            alt="Coffee farmer on the plantation"
+            loading="lazy"
+          />
+          <div class="story-overlay-text">Better Coffee. Happier Days.</div>
+        </div>
+        <div class="story-content">
+          <h2>A More <em>Meaningful Cup</em></h2>
+          <p class="story-lead">
+            We work directly with farmers, support sustainable practices, and
+            roast with purpose — so every sip makes a positive impact.
+          </p>
+          <ul class="story-list">
+            <li>
+              <span class="story-icon">🌍</span>
+              <div>
+                <strong>Direct Trade</strong>
+                <p>Support farmers fairly</p>
+              </div>
+            </li>
+            <li>
+              <span class="story-icon">♻️</span>
+              <div>
+                <strong>Sustainable</strong>
+                <p>Earth-friendly packaging</p>
+              </div>
+            </li>
+            <li>
+              <span class="story-icon">☕</span>
+              <div>
+                <strong>Small Batch Roasted</strong>
+                <p>For maximum flavour</p>
+              </div>
+            </li>
+            <li>
+              <span class="story-icon">🌱</span>
+              <div>
+                <strong>A Greener Tomorrow</strong>
+                <p>Good coffee does good</p>
+              </div>
+            </li>
+          </ul>
+          <a href="#" class="link-arrow">Our Impact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED -->
+    <section id="featured" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Featured Products</h2>
+          <a href="#" class="link-arrow">View All Products</a>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&q=80"
+                alt="Ethiopia Yirgacheffe"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-info">
+              <h3>Ethiopia Yirgacheffe</h3>
+              <p class="product-notes">Floral · Citrus · Bright</p>
+              <div class="product-footer">
+                <span class="price">$16.00</span
+                ><button class="btn-add">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&q=80"
+                alt="Brewery French Press"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-info">
+              <h3>Brewery French Press</h3>
+              <p class="product-notes">Brew bold. Brew better.</p>
+              <div class="product-footer">
+                <span class="price">$34.00</span
+                ><button class="btn-add">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&q=80"
+                alt="Artisan Ceramic Mug"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-info">
+              <h3>Artisan Ceramic Mug</h3>
+              <p class="product-notes">Minimal. Modern. Timeless.</p>
+              <div class="product-footer">
+                <span class="price">$22.00</span
+                ><button class="btn-add">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img">
+              <img
+                src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400&q=80"
+                alt="Signature Blend"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-info">
+              <h3>Signature Blend</h3>
+              <p class="product-notes">Rich · Smooth · Balanced</p>
+              <div class="product-footer">
+                <span class="price">$18.00</span
+                ><button class="btn-add">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Real People. Real Flavor.</h2>
+          <a href="#" class="link-arrow">View All Reviews</a>
+        </div>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">
+              "Brewery has completely changed my mornings. The quality is
+              unmatched."
+            </p>
+            <div class="author">
+              <div class="author-avatar">SL</div>
+              <div><strong>Sarah L.</strong><span>Verified Buyer</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">
+              "Rich, smooth, and so fresh. You can taste the difference. Highly
+              recommend!"
+            </p>
+            <div class="author">
+              <div class="author-avatar">JT</div>
+              <div><strong>James T.</strong><span>Verified Buyer</span></div>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">
+              "Beautiful packaging, incredible flavor, and a brand that actually
+              cares."
+            </p>
+            <div class="author">
+              <div class="author-avatar">ER</div>
+              <div><strong>Emily R.</strong><span>Verified Buyer</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-inner">
+          <div>
+            <h2>Join Our Coffee Circle</h2>
+            <p>Get exclusive offers, brewing tips, and new arrivals.</p>
+          </div>
+          <form class="newsletter-form" novalidate>
+            <input
+              type="email"
+              placeholder="Your email address"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="form-msg" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+   
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+
+    <!-- Footer CTA -->
+    <div class="footer-cta">
+      <div class="footer-cta-text">
+        <span class="footer-eyebrow">LET'S TALK COFFEE</span>
+        <h2>Let's Brew <em>Something</em> Together</h2>
+        <p>Questions, wholesale, or just want to say hi — we're always up for a chat over a good cup.</p>
+      </div>
+      <a href="mailto:hello@brewery.com" class="btn btn-primary footer-cta-btn">
+        Get in Touch ↗
+      </a>
+    </div>
+
+    <!-- Footer Main -->
+    <div class="footer-container">
+
+      <div class="footer-brand">
+        <a href="#hero" class="logo">Brewery<span>.</span></a>
+        <p>
+          More than just coffee. A little moment of comfort,
+          crafted to make every day brighter.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PIN</a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#categories">Shop All</a></li>
+          <li><a href="#menu">Coffee Menu</a></li>
+          <li><a href="#featured">Best Sellers</a></li>
+          <li><a href="#story">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links footer-hours">
+        <h4>Visit Us</h4>
+        <p>Mon – Fri · 7am – 6pm<br />Sat – Sun · 8am – 4pm</p>
+        <a href="mailto:hello@brewery.com" class="footer-mail">hello@brewery.com</a>
+        <span class="footer-addr">12 Roast Lane, Portland</span>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>© 2026 Brewery. All rights reserved.</p>
+      <div class="footer-payments">
+        <span>VISA</span>
+        <span>MC</span>
+        <span>AMEX</span>
+        <span>PAYPAL</span>
+      </div>
+      <p>Crafted with love & coffee. ☕</p>
+    </div>
+
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
